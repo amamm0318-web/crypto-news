@@ -1,6 +1,60 @@
 {
- "updated": "2026-11-28T10:07:40.937009+00:00",
+ "updated": "2026-11-28T18:46:46.687997+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+   "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+   "published": "2026-11-28T18:01:02+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+   "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+   "published": "2026-11-28T17:01:02+00:00"
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+   "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+   "published": "2026-11-28T16:01:54+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+   "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+   "published": "2026-11-28T14:01:02+00:00"
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+   "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+   "published": "2026-11-28T14:00:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-28T13:55:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+   "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-28T13:28:00+00:00"
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+   "published": "2026-11-28T13:02:18+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+   "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-28T10:31:00+00:00"
+  },
   {
    "source": "CoinDesk",
    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
@@ -9,15 +63,9 @@
   },
   {
    "source": "Cointelegraph",
-   "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+   "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
    "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-11-28T07:43:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T22:12:51+00:00"
   },
   {
    "source": "Decrypt",
@@ -212,64 +260,16 @@
    "published": "2026-11-27T07:33:01+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-   "url": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T07:19:44+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-   "url": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T05:22:36+00:00"
-  },
-  {
    "source": "CoinDesk",
    "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
    "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
    "published": "2026-11-27T05:06:32+00:00"
   },
   {
-   "source": "CoinDesk",
-   "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-   "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-   "published": "2026-11-27T04:45:47+00:00"
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-   "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-   "published": "2026-11-27T04:29:47+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
    "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
    "published": "2026-11-26T22:01:02+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-   "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-   "published": "2026-11-26T21:01:03+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
-   "url": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-   "published": "2026-11-26T19:01:02+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "url": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-   "published": "2026-11-26T18:15:29+00:00"
-  },
-  {
-   "source": "CoinDesk",
-   "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-   "url": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-   "published": "2026-11-26T17:30:00+00:00"
   }
  ]
 }
