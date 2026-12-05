@@ -1,17 +1,47 @@
 {
- "updated": "2026-12-05T07:20:18.806022+00:00",
+ "updated": "2026-12-05T16:59:41.678276+00:00",
  "items": [
   {
-   "source": "Cointelegraph",
-   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-   "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T22:46:06+00:00"
+   "source": "Decrypt",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "published": "2026-12-05T16:01:02+00:00"
   },
   {
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T22:28:34+00:00"
+   "published": "2026-12-05T14:31:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T14:23:00+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "published": "2026-12-05T14:01:04+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T10:23:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-05T07:46:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T22:46:06+00:00"
   },
   {
    "source": "Decrypt",
@@ -128,28 +158,10 @@
    "published": "2026-12-04T13:17:47+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:01:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-   "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T12:38:40+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
    "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
    "published": "2026-12-04T12:27:35+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T10:54:21+00:00"
   },
   {
    "source": "Decrypt",
@@ -168,18 +180,6 @@
    "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
    "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
    "published": "2026-12-03T21:16:02+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-   "published": "2026-12-03T20:36:28+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-   "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-   "published": "2026-12-03T19:38:02+00:00"
   }
  ]
 }
