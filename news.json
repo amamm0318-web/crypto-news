@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-05T16:59:41.678276+00:00",
+ "updated": "2026-12-05T23:08:20.766456+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "published": "2026-12-05T17:01:02+00:00"
+  },
   {
    "source": "Decrypt",
    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
@@ -174,12 +180,6 @@
    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
    "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
    "published": "2026-12-03T22:06:03+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-   "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-   "published": "2026-12-03T21:16:02+00:00"
   }
  ]
 }
