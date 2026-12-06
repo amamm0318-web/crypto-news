@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-06T07:06:54.037900+00:00",
+ "updated": "2026-12-06T16:57:21.082738+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "published": "2026-12-06T16:01:03+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "published": "2026-12-06T15:18:20+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:20:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Payward wins conditional OCC approval for US national trust bank",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:08:00+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+   "published": "2026-12-06T14:01:02+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "France’s DeFi liability proposal could leave platforms paying",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:00:00+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "published": "2026-12-06T11:37:58+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T10:40:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T07:40:00+00:00"
+  },
   {
    "source": "Decrypt",
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -12,12 +66,6 @@
    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
    "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
    "published": "2026-12-05T16:01:02+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T14:31:00+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -122,64 +170,16 @@
    "published": "2026-12-04T17:36:03+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-   "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:18:57+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:02:57+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
    "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
    "published": "2026-12-04T16:57:10+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T16:00:00+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
    "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
    "published": "2026-12-04T15:45:42+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:49:00+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-   "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-   "published": "2026-12-04T13:17:47+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-   "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-   "published": "2026-12-04T12:27:35+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-   "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-   "published": "2026-12-04T10:36:15+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-   "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-   "published": "2026-12-03T22:06:03+00:00"
   }
  ]
 }
