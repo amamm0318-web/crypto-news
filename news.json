@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-07T21:40:42.819052+00:00",
+ "updated": "2026-12-08T07:31:29.919889+00:00",
  "items": [
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T06:00:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T05:57:10+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T04:57:35+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+   "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T03:22:43+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T00:57:41+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "published": "2026-12-07T22:31:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin treasury firms split on strategy amid market downturn",
+   "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T22:18:21+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+   "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T22:05:31+00:00"
+  },
   {
    "source": "Decrypt",
    "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
@@ -92,12 +140,6 @@
    "published": "2026-12-07T14:37:02+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T14:10:09+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
    "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
@@ -116,22 +158,10 @@
    "published": "2026-12-07T13:29:45+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-   "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T13:08:46+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
    "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
    "published": "2026-12-07T11:40:49+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T11:38:28+00:00"
   },
   {
    "source": "Decrypt",
@@ -146,40 +176,10 @@
    "published": "2026-12-07T10:40:03+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T10:36:57+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "UK targets near-final tokenized securities framework by mid-2028",
-   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T10:08:30+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T08:40:22+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "BN254 explained: What Ethereum’s warning means for crypto",
-   "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T06:00:11+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
    "published": "2026-12-06T16:01:03+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "published": "2026-12-06T15:18:20+00:00"
   }
  ]
 }
