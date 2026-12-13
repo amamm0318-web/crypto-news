@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-12T10:57:03.650991+00:00",
+ "updated": "2026-12-13T02:43:52.116026+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "published": "2026-12-12T15:01:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-12T13:19:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-12T12:02:00+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
@@ -12,12 +30,6 @@
    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-12T06:44:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T21:57:21+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -122,12 +134,6 @@
    "published": "2026-12-11T09:14:53+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T07:58:36+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
    "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
@@ -174,12 +180,6 @@
    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
    "published": "2026-12-10T14:11:40+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-   "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-   "published": "2026-12-10T14:02:20+00:00"
   }
  ]
 }
