@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-13T02:43:52.116026+00:00",
+ "updated": "2026-12-13T17:22:09.774102+00:00",
  "items": [
   {
    "source": "Decrypt",
-   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-   "published": "2026-12-12T15:01:03+00:00"
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+   "published": "2026-12-13T15:01:03+00:00"
   },
   {
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T13:19:00+00:00"
+   "published": "2026-12-13T14:25:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T12:15:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T10:11:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T07:07:00+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "published": "2026-12-12T15:01:03+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -110,28 +134,10 @@
    "published": "2026-12-11T11:35:15+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T11:08:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T10:02:35+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
    "published": "2026-12-11T10:01:56+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Washington state judge rules Coinbase staking is not a security",
-   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T09:14:53+00:00"
   },
   {
    "source": "Decrypt",
@@ -174,12 +180,6 @@
    "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
    "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
    "published": "2026-12-10T17:06:15+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-   "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-   "published": "2026-12-10T14:11:40+00:00"
   }
  ]
 }
