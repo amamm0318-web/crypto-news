@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-13T17:22:09.774102+00:00",
+ "updated": "2026-12-14T07:39:46.753584+00:00",
  "items": [
   {
-   "source": "Decrypt",
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "published": "2026-12-13T15:01:03+00:00"
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T07:36:02+00:00"
   },
   {
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T14:25:00+00:00"
+   "published": "2026-12-14T05:54:37+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T02:25:13+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T00:02:43+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T23:16:27+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+   "published": "2026-12-13T15:01:03+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -80,12 +104,6 @@
    "published": "2026-12-11T17:43:44+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:05:44+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
@@ -104,28 +122,10 @@
    "published": "2026-12-11T13:33:44+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-   "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T13:15:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-   "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T12:41:31+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
    "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
    "published": "2026-12-11T12:37:49+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T11:52:08+00:00"
   },
   {
    "source": "Decrypt",
