@@ -1,185 +1,185 @@
 {
- "updated": "2026-12-15T04:54:00.090429+00:00",
+ "updated": "2026-12-16T00:59:46.232372+00:00",
  "items": [
   {
-   "source": "Cointelegraph",
-   "title": "US states sue to block CFTC’s new prediction market rule",
-   "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T01:43:07+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-   "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T23:39:02+00:00"
+   "source": "Decrypt",
+   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+   "published": "2026-12-15T22:32:00+00:00"
   },
   {
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T22:52:54+00:00"
+   "published": "2026-12-15T22:31:49+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T22:02:20+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T21:47:40+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T21:10:26+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+   "published": "2026-12-15T20:46:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T20:44:48+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+   "published": "2026-12-15T20:26:28+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "published": "2026-12-15T19:16:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T19:10:43+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+   "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+   "published": "2026-12-15T18:46:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+   "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T18:19:39+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+   "published": "2026-12-15T18:16:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+   "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T18:03:32+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Google Cloud shuts down blockchain node services amid institutional push",
+   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T17:38:26+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+   "published": "2026-12-15T17:29:27+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+   "published": "2026-12-15T17:15:36+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "published": "2026-12-15T15:54:09+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "published": "2026-12-15T14:01:02+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+   "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+   "published": "2026-12-15T13:38:39+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T13:30:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T13:17:47+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ledger traces private key vulnerability to operating system bug",
+   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T12:49:58+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+   "published": "2026-12-15T11:50:46+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T11:39:06+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+   "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T11:30:00+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+   "published": "2026-12-15T11:11:07+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "EU regulator urges crypto users to avoid unauthorized providers",
+   "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T10:57:55+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "published": "2026-12-15T10:40:27+00:00"
   },
   {
    "source": "Decrypt",
    "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
    "published": "2026-12-14T22:36:03+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T22:29:25+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-   "published": "2026-12-14T22:09:44+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "US regulator kicks off stablecoin licensing under new federal rules",
-   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T21:51:41+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-   "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T21:27:06+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-   "published": "2026-12-14T20:36:02+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T20:08:57+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "published": "2026-12-14T19:36:04+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-   "url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-   "published": "2026-12-14T19:09:41+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-   "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T18:18:19+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-   "published": "2026-12-14T17:46:03+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T17:27:42+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-   "published": "2026-12-14T17:21:18+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "published": "2026-12-14T17:06:54+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "url": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-   "published": "2026-12-14T16:23:12+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "published": "2026-12-14T13:28:36+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T13:22:54+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Morning Minute: Washington Turns AI on the Hackers",
-   "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-   "published": "2026-12-14T13:03:28+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-   "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T13:00:03+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-   "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-   "published": "2026-12-14T12:20:45+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-   "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T11:49:54+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-   "published": "2026-12-14T11:28:37+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-   "published": "2026-12-14T11:08:52+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-   "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T10:50:07+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-   "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T10:25:49+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T08:13:59+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "published": "2026-12-13T15:01:03+00:00"
   }
  ]
 }
