@@ -1,17 +1,59 @@
 {
- "updated": "2026-12-16T00:59:46.232372+00:00",
+ "updated": "2026-12-16T12:17:37.222276+00:00",
  "items": [
   {
-   "source": "Decrypt",
-   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-   "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-   "published": "2026-12-15T22:32:00+00:00"
+   "source": "Cointelegraph",
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T10:26:07+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T10:05:34+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T08:43:09+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+   "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T08:07:29+00:00"
   },
   {
    "source": "Cointelegraph",
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T22:31:49+00:00"
+   "published": "2026-12-16T05:54:59+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T04:32:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+   "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T03:29:45+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T01:55:33+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+   "published": "2026-12-15T22:32:00+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -86,12 +128,6 @@
    "published": "2026-12-15T18:03:32+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Google Cloud shuts down blockchain node services amid institutional push",
-   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T17:38:26+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
@@ -122,52 +158,16 @@
    "published": "2026-12-15T13:38:39+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T13:30:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T13:17:47+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Ledger traces private key vulnerability to operating system bug",
-   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T12:49:58+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
    "published": "2026-12-15T11:50:46+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T11:39:06+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-   "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T11:30:00+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
    "published": "2026-12-15T11:11:07+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "EU regulator urges crypto users to avoid unauthorized providers",
-   "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T10:57:55+00:00"
   },
   {
    "source": "Decrypt",
