@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-17T09:33:29.862450+00:00",
+ "updated": "2026-12-17T16:25:43.274031+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+   "published": "2026-12-17T15:27:34+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T14:00:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:20:38+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:13:17+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T13:00:00+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T12:30:46+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T11:39:11+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T10:51:54+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
@@ -12,12 +60,6 @@
    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T08:17:35+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T06:00:00+00:00"
   },
   {
    "source": "Cointelegraph",
@@ -80,22 +122,10 @@
    "published": "2026-12-16T19:17:12+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T18:54:11+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
    "published": "2026-12-16T18:19:29+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T18:17:25+00:00"
   },
   {
    "source": "Decrypt",
@@ -104,40 +134,16 @@
    "published": "2026-12-16T17:15:02+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T16:24:15+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "published": "2026-12-16T16:18:09+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:15:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:05:34+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
    "published": "2026-12-16T13:01:02+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T10:26:07+00:00"
   },
   {
    "source": "Decrypt",
@@ -174,12 +180,6 @@
    "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
    "published": "2026-12-15T18:16:03+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-   "published": "2026-12-15T17:29:27+00:00"
   }
  ]
 }
