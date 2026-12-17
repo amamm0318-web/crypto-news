@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16T21:37:55.456681+00:00",
+ "updated": "2026-12-17T02:11:05.411114+00:00",
  "items": [
+  {
+   "source": "Cointelegraph",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T00:44:15+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T23:54:23+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T22:18:37+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "published": "2026-12-16T22:15:02+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T21:44:46+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -69,12 +99,6 @@
   },
   {
    "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:44:09+00:00"
-  },
-  {
-   "source": "Cointelegraph",
    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T13:15:00+00:00"
@@ -114,24 +138,6 @@
    "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
    "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-16T08:07:29+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T04:32:00+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T03:29:45+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T01:55:33+00:00"
   },
   {
    "source": "Decrypt",
@@ -174,12 +180,6 @@
    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
    "published": "2026-12-15T17:29:27+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-   "published": "2026-12-15T17:15:36+00:00"
   }
  ]
 }
