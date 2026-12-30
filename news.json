@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-30T14:00:12.342809+00:00",
+ "updated": "2026-12-30T21:10:44.979981+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "published": "2026-12-30T20:56:52+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T20:04:25+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T19:38:27+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T19:09:45+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "published": "2026-12-30T18:46:04+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T18:25:50+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "published": "2026-12-30T17:46:32+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "published": "2026-12-30T17:01:02+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "published": "2026-12-30T16:36:58+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T16:21:32+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T15:59:01+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
@@ -62,42 +128,6 @@
    "published": "2026-12-30T08:09:35+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T07:44:17+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T03:58:16+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T01:54:18+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T23:02:40+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T22:12:43+00:00"
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T22:09:54+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -150,36 +180,6 @@
    "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
    "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
    "published": "2026-12-29T12:01:04+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "published": "2026-12-28T22:12:01+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-   "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-   "published": "2026-12-28T20:29:52+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-   "published": "2026-12-28T18:56:30+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-   "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-   "published": "2026-12-28T17:50:47+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-   "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-   "published": "2026-12-28T16:58:01+00:00"
   }
  ]
 }
