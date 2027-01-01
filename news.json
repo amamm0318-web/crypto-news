@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T17:15:12.262782+00:00",
+ "updated": "2027-01-01T23:27:00.458186+00:00",
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "published": "2027-01-01T18:01:03+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T17:13:39+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
@@ -116,12 +128,6 @@
    "published": "2026-12-31T02:14:05+00:00"
   },
   {
-   "source": "Cointelegraph",
-   "title": "NSA names cryptographic algorithms at risk from AI advances",
-   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T23:26:58+00:00"
-  },
-  {
    "source": "Decrypt",
    "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
    "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
@@ -174,12 +180,6 @@
    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
    "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
    "published": "2026-12-29T20:08:10+00:00"
-  },
-  {
-   "source": "Decrypt",
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "published": "2026-12-29T19:16:03+00:00"
   }
  ]
 }
